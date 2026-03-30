@@ -14,10 +14,7 @@ Welcome to the Miso wiki. Use the sidebar to navigate or jump to a page below.
 
 ## Claude Skills
 
-Skills for Claude Code that automate common Miso workflows. Install any skill with a single `curl` command — see each page for instructions.
-
-- **[miso-convert Skill](miso-convert-Skill)** — Convert an existing HTML website into a Miso project automatically
-- **[miso-schema Skill](miso-schema-Skill)** — Generate pre-filled Schema.org JSON-LD config files from your project's real data
+- **[Claude Skills](Claude-Skills)** — Automate common Miso workflows with Claude Code (`miso-convert`, `miso-schema`)
 
 ## Quick links
 
