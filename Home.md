@@ -11,7 +11,13 @@ Welcome to the Miso wiki. Use the sidebar to navigate or jump to a page below.
 ## Guides
 
 - **[Migrating to Miso](Migrating-to-Miso)** — Migrate from Jekyll or Hugo, plus a full Liquid → Twig syntax reference
-- **[miso-convert Skill](miso-convert-Skill)** — Automated HTML-to-Miso conversion using Claude Code
+
+## Claude Skills
+
+Skills for Claude Code that automate common Miso workflows. Install any skill with a single `curl` command — see each page for instructions.
+
+- **[miso-convert Skill](miso-convert-Skill)** — Convert an existing HTML website into a Miso project automatically
+- **[miso-schema Skill](miso-schema-Skill)** — Generate pre-filled Schema.org JSON-LD config files from your project's real data
 
 ## Quick links
 
